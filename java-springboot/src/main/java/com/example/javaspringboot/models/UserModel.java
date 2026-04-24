@@ -1,0 +1,13 @@
+package com.example.javaspringboot.models;
+
+public class UserModel {
+    private String name;
+
+    public UserModel(String name){
+        this.name = name;
+    }
+
+    public String getName(){
+        return name;
+    }
+}
